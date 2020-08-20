@@ -1,5 +1,5 @@
-Welcome to the Projeto-Lokomat-e-ZeroG wiki!
-
+## Bem vindo ao Projeto-Lokomat-e-ZeroG wiki!
+- Tenha uma visão geral do nosso projeto no link [Readme](https://github.com/Alexandrecf94/Projeto-Lokomat-e-ZeroG/blob/master/README.md)
 
 ## Objetivos do projeto
 - Criar rotina para posicionamento adequado do paciente
